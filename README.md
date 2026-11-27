@@ -33,8 +33,8 @@
 | Project | What it does | Built with |
 |---|---|---|
 | **Reloop** | Second-hand marketplace with listing review, cart, and separate dashboards for buyers, moderators and admins | React, TypeScript, Tailwind, Laravel, MySQL |
-| **Home Rental System** | Lets people view houses online before visiting | Web |
-| **Delivery System** | Order food and track the delivery | Web |
+| **Home Rental System** | Lets people view houses online before visiting | PHP |
+| **Delivery System** | Order food and track the delivery | PHP |
 
 ---
 
