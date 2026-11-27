@@ -1,40 +1,41 @@
-👋 Hi, I'm Abel
-🚀 About Me
-💻 I'm passionate about software engineering
-🎓 Final-year Computer Science student
-🌱 Currently learning and improving my skills in web development
-🤝 Open to collaborating on interesting projects
-🛠️ Tech Stack
-Languages: JavaScript, Python, C++
-Frontend: React, HTML, CSS
-Backend: Node.js, Express
-Tools: Git, GitHub, Linux
-📌 Projects
-🏠 Home Rental System – View houses online before visiting
-🚚 Delivery System – Order food and track delivery
-📫 Contact Me
-📸 Instagram: @a.talks.0
-✉️ Email: abeldingetu1@gmail.com
-⭐️ Always learning, always building.
-<!---
-podo-abel/podo-abel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-=======
-# React + Vite
+<h1 align="center">Hi, I'm Abel</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Full-stack+web+developer;React+%C2%B7+TypeScript+%C2%B7+Laravel;Final-year+Software+Engineering+student" alt="Full-stack web developer" />
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <a href="mailto:abeldingetu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/cain_0a"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+### About me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Final-year Software Engineering student focused on full-stack web development
+- Currently building **Reloop**, a second-hand marketplace for Ethiopia, as an intern
+- I care about clean, readable code and products that solve real local problems
+- Open to collaborating on interesting projects
 
-## Expanding the ESLint configuration
+### Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 0b13560 (Initial commit: React portfolio website)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,php,html,css&theme=dark" alt="Languages" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express,laravel,mysql&theme=dark" alt="Frameworks and databases" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Tools" />
+</p>
+
+### Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **Reloop** | Second-hand marketplace with listing review, cart, and separate dashboards for buyers, moderators and admins | React, TypeScript, Tailwind, Laravel, MySQL |
+| **Home Rental System** | Lets people view houses online before visiting | Web |
+| **Delivery System** | Order food and track the delivery | Web |
+
+---
+
+<p align="center"><i>Always learning, always building.</i></p>
